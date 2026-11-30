@@ -3,7 +3,7 @@ module github.com/eumel8/clustercheck
 go 1.27.3
 
 require (
-	github.com/fluxcd/helm-controller/api v1.7.1
+	github.com/fluxcd/helm-controller/api v1.7.2
 	github.com/fluxcd/kustomize-controller/api v1.10.1
 	github.com/mattn/go-runewidth v0.0.31
 	k8s.io/apimachinery v0.37.2
